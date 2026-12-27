@@ -23,9 +23,7 @@
 ```yaml
 Name        : Luis Waldo
 Degree      : B.B.A. in General Business, Marketing (Magna Cum Laude)
-School      : University of Houston-Downtown, 2026
 Focus Areas : Digital Marketing · Analytics · Strategy · Integrated Communications
-Location    : Houston, TX area
 Currently   : Open to full-time marketing roles
 Superpower  : Turning data into decisions and clicks into conversions
 ```

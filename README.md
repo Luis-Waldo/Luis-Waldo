@@ -24,7 +24,6 @@
 Name        : Luis Waldo
 Degree      : B.B.A. in General Business, Marketing (Magna Cum Laude)
 Focus Areas : Digital Marketing · Analytics · Strategy · Integrated Communications
-Currently   : Open to full-time marketing roles
 Superpower  : Turning data into decisions and clicks into conversions
 ```
 

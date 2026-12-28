@@ -72,11 +72,11 @@ I'm a marketing graduate passionate about the intersection of **creativity and a
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">👑 ThronePhones Go-to-Market</h3>
-      <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/tree/main/thronephones-go-to-market"><img src="https://raw.githubusercontent.com/Luis-Waldo/Marketing-Portfolio/main/images/tp.jpg" alt="ThronePhones Go-to-Market preview" width="100%"/></a>
+      <h3 align="center">👑 Royal Notes Go-to-Market</h3>
+      <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/tree/main/royal-notes-go-to-market"><img src="https://raw.githubusercontent.com/Luis-Waldo/Marketing-Portfolio/main/images/tp.jpg" alt="Royal Notes Go-to-Market preview" width="100%"/></a>
       <p align="center">
-        <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/tree/main/thronephones-go-to-market"><img src="https://img.shields.io/badge/View_Project-0f3460?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/></a>
-        <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/thronephones-go-to-market/ThronePhones-Launch-GTM-Strategy.pdf"><img src="https://img.shields.io/badge/View_Deck-e94560?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View Deck"/></a>
+        <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/tree/main/royal-notes-go-to-market"><img src="https://img.shields.io/badge/View_Project-0f3460?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/></a>
+        <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/royal-notes-go-to-market/Royal-Notes-Launch-GTM-Strategy.pdf"><img src="https://img.shields.io/badge/View_Deck-e94560?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View Deck"/></a>
       </p>
       <p align="center">Concept launch for a true wireless lossless headphone: market gap, 4 segments, 8 buyer personas, pricing and a 3-phase rollout.</p>
       <p align="center">
@@ -112,7 +112,7 @@ I'm a marketing graduate passionate about the intersection of **creativity and a
 |---|---|---|---|
 | 📊 SEO/SEM Campaign Analytics | Performance Analytics | SEM, SEO, A/B testing, ROAS | [Deck →](https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/simternship-sem-campaign/Simternship-SEO-SEM-Performance.pdf) |
 | ⚡ Hyper Heal Integrated Campaign | Integrated Marketing | STP, 4Ps, media mix, video | [Deck →](https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/hyper-heal-integrated-campaign/HyperHeal-Integrated-Marketing-Campaign.pdf) |
-| 👑 ThronePhones Go-to-Market | Product Launch | SWOT, competitive analysis, pricing | [Deck →](https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/thronephones-go-to-market/ThronePhones-Launch-GTM-Strategy.pdf) |
+| 👑 Royal Notes Go-to-Market | Product Launch | SWOT, competitive analysis, pricing | [Deck →](https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/royal-notes-go-to-market/Royal-Notes-Launch-GTM-Strategy.pdf) |
 | 🌲 Piney Woods Retreat | Proposal & GTM | Research, personas, projections | [Deck →](https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/piney-woods-retreat/PineyWoods-Retreat-Proposal-GTM.pdf) |
 
 > 🔗 Full portfolio with visual previews: **[Marketing Portfolio](https://github.com/Luis-Waldo/Marketing-Portfolio)**

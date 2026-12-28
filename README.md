@@ -78,7 +78,7 @@ I'm a marketing graduate passionate about the intersection of **creativity and a
         <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/tree/main/royal-notes-go-to-market"><img src="https://img.shields.io/badge/View_Project-0f3460?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/></a>
         <a href="https://github.com/Luis-Waldo/Marketing-Portfolio/blob/main/royal-notes-go-to-market/Royal-Notes-Launch-GTM-Strategy.pdf"><img src="https://img.shields.io/badge/View_Deck-e94560?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View Deck"/></a>
       </p>
-      <p align="center">Concept launch for a true wireless lossless headphone: market gap, 4 segments, 8 buyer personas, pricing and a 3-phase rollout.</p>
+      <p align="center">Concept launch for a wireless lossless headphone: market gap, 4 segments, 8 buyer personas, pricing and a 3-phase rollout.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Go--to--Market-e94560?style=flat&logoColor=white" alt="Go-to-Market"/>
         <img src="https://img.shields.io/badge/Buyer_Personas-16213e?style=flat&logoColor=white" alt="Buyer Personas"/>
